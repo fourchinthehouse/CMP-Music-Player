@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/app/src/main/assets/stock/flux/0.jpg" width="144" alt="CMP generated cover art">
+  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/docs/cmp-icon.svg" width="112" alt="CMP app icon">
   <h1>CMP</h1>
   <p>Музыка на устройстве. Собственный звук, выразительная графика и гибкое оформление.</p>
   <p>
@@ -27,6 +27,14 @@ CMP — музыкальный плеер для файлов на телефо�
 - **Редактор тем** с импортом/экспортом JSON и отдельными настройками оформления.
 - **Тексты песен** из тегов и локальных LRC/TXT-файлов или опционально из LRCLIB.
 - **Системное управление музыкой** в уведомлении и на поддерживаемых гарнитурах.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/app/src/main/assets/stock/flux/0.jpg" width="120" alt="Flux cover art">
+  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/app/src/main/assets/stock/prism/0.jpg" width="120" alt="Prism cover art">
+  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/app/src/main/assets/stock/tape/0.jpg" width="120" alt="Tape cover art">
+  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/app/src/main/assets/stock/orbit/0.jpg" width="120" alt="Orbit cover art">
+  <p><sub>Стоковые обложки для тем Flux, Prism, Tape и Orbit</sub></p>
+</div>
 
 ## Privacy
 
