@@ -1,0 +1,15 @@
+.tools/
+.gradle/
+.kotlin/
+**/build/
+/dist/
+/release/
+/private-signing/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+*.jks
+*.keystore
+signing.properties

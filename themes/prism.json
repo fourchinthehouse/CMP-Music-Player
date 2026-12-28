@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Prism",
+  "style": "glass",
+  "background": "#111525",
+  "surface": "#30394F",
+  "text": "#EFF4FF",
+  "muted": "#AAB8D3",
+  "accent": "#B1D0FF",
+  "coverRadius": 30,
+  "backgroundMotion": true,
+  "visualizer": true
+}

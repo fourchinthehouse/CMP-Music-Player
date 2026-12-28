@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Orbit",
+  "style": "chrome",
+  "background": "#1C162C",
+  "surface": "#3E3057",
+  "text": "#F6E8FF",
+  "muted": "#B9A1D0",
+  "accent": "#DEACFF",
+  "coverRadius": 18,
+  "backgroundMotion": true,
+  "visualizer": true
+}

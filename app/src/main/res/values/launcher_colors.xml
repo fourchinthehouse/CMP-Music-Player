@@ -1,0 +1,12 @@
+<resources>
+    <color name="cmp_citrus_background">#F9CB59</color>
+    <color name="cmp_classic_background">#101A1B</color>
+    <color name="cmp_ember_background">#441F1A</color>
+    <color name="cmp_graphite_background">#1B1C1E</color>
+    <color name="cmp_orbit_background">#292044</color>
+    <color name="cmp_pixel_background">#242B2D</color>
+    <color name="cmp_prism_background">#0D3048</color>
+    <color name="cmp_pulse_background">#5B203E</color>
+    <color name="cmp_system_background">#30354A</color>
+    <color name="cmp_tape_background">#35251D</color>
+</resources>

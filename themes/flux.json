@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Flux",
+  "style": "tonal",
+  "background": "#101A1B",
+  "surface": "#233336",
+  "text": "#F0F5ED",
+  "muted": "#9EAFAB",
+  "accent": "#B6F0CD",
+  "coverRadius": 24,
+  "backgroundMotion": true,
+  "visualizer": true
+}

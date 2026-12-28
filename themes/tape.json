@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Tape",
+  "style": "retro",
+  "background": "#1B1B19",
+  "surface": "#34342E",
+  "text": "#F4EACD",
+  "muted": "#A8A48F",
+  "accent": "#FFB142",
+  "coverRadius": 4,
+  "backgroundMotion": true,
+  "visualizer": true
+}

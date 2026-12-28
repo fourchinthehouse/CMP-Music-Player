@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Ember",
+  "background": "#211515",
+  "surface": "#3B2725",
+  "text": "#FFF0E5",
+  "muted": "#C6A49B",
+  "accent": "#FFB482",
+  "coverRadius": 8,
+  "backgroundMotion": true,
+  "visualizer": true
+}

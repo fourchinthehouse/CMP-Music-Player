@@ -1,0 +1,46 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:theme="@style/AppTheme" android:label="CMP" android:icon="@mipmap/cmp_classic" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules" android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <!-- The player must outlive a launcher alias being disabled during an icon switch. -->
+        <activity android:name=".LauncherActivity" android:exported="false" android:relinquishTaskIdentity="true" />
+        <!-- Keep the original launcher component name for users updating CMP. -->
+        <activity-alias android:name=".EntryActivity" android:targetActivity=".LauncherActivity" android:enabled="true" android:exported="true" android:icon="@mipmap/cmp_classic">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconSystem" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_system">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconGraphite" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_graphite">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconPrism" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_prism">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconTape" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_tape">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconOrbit" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_orbit">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconPulse" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_pulse">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconCitrus" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_citrus">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconPixel" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_pixel">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".IconEmber" android:targetActivity=".LauncherActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/cmp_ember">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity-alias>
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".SetupActivity" android:exported="false" android:relinquishTaskIdentity="true" />
+        <service android:name=".PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+    </application>
+</manifest>
