@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/fourchinthehouse/CMP-Music-Player/main/docs/cmp-icon.svg" width="112" alt="CMP app icon">
+  <img src="docs/cmp-icon.svg" width="112" alt="CMP app icon">
   <h1>CMP</h1>
   <p>Музыка на устройстве. Собственный звук, выразительная графика и гибкое оформление.</p>
   <p>
